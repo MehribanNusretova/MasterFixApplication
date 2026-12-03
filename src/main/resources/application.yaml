@@ -6,7 +6,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5434/ustafix_db
     username: postgres
-    password: 12345
+    password: ${DB_PASSWORD:12345}
 
   jpa:
     hibernate:
